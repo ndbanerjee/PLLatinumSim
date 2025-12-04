@@ -31,7 +31,7 @@ Public NotInheritable Class AboutBox1
         Else
             Me.txtbox_AboutBox_Description.Text += vbNewLine & vbNewLine &
 "The Source Code Form of this application is available at 
-https://git.ti.com/cgit/pllatinum-sim/pllatinum-sim-public/, and is 
+https://git.ti.com/cgit/CTS_PS/pllatinum-sim-public/, and is 
 subject to the terms of the Mozilla Public License, v. 2.0. If a copy 
 of the MPL was not distributed with this application or is not 
 included in the source repository, You can obtain one at 
