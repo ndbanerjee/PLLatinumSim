@@ -1,0 +1,16 @@
+﻿extensions: .vb
+' PLLatinum Sim - PLL Simulation and Design Tool
+' Copyright © %CurrentYear% Texas Instruments Incorporated - https://www.ti.com/
+' SPDX-License-Identifier: MPL-2.0
+' 
+' This Source Code Form is subject to the terms of the Mozilla Public
+' License, v. 2.0. If a copy of the MPL was not distributed with this
+' file, You can obtain one at https://mozilla.org/MPL/2.0/.
+extensions:  .xml .config .xsd .manifest .myapp .resx .settings
+<!-- PLLatinum Sim - PLL Simulation and Design Tool
+   - Copyright © %CurrentYear% Texas Instruments Incorporated - https://www.ti.com/
+   - SPDX-License-Identifier: MPL-2.0
+   
+   - This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at https://mozilla.org/MPL/2.0/. -->

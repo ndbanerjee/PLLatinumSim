@@ -1,0 +1,23 @@
+# all build artifacts
+src/PLLatinum Sim/bin/*
+src/PLLatinum Sim/obj/*
+
+# visual studio
+.vs/
+.vscode
+nupkg/
+project.lock.json
+*.swp
+*.*~
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# miscellaneous
+.DS_Store
+thumbs.db
+*.bak
+*.backup
+/.backup
+__pycache__/

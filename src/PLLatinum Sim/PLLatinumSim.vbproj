@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- PLLatinum Sim - PLL Simulation and Design Tool
+   - Copyright © 2025 Texas Instruments Incorporated - https://www.ti.com/
+   - SPDX-License-Identifier: MPL-2.0
+   
+   - This Source Code Form is subject to the terms of the Mozilla Public
+   - License, v. 2.0. If a copy of the MPL was not distributed with this
+   - file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{716F1470-040E-4BD1-8DE9-4EEC8B74576B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>TIPLLatinumSim.My.MyApplication</StartupObject>
+    <RootNamespace>TIPLLatinumSim</RootNamespace>
+    <AssemblyName>TIPLLatinumSim</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <PublisherName>test1</PublisherName>
+    <SuiteName>test2</SuiteName>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.7.0.0</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>TIPLLatinumSim.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>TIPLLatinumSim.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>B42D8484DC39AC026C7B4054FB63DA9426130404</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>TISynthOptimizer_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Security.Cryptography" />
+    <Import Include="System.Security.Cryptography.Xml" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.Designer.vb">
+      <DependentUpon>AboutBox1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AboutBox1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BodePlot.vb" />
+    <Compile Include="CalculateFilter.vb" />
+    <Compile Include="CalculateLockTime.vb" />
+    <Compile Include="CalculatePhaseNoise.vb" />
+    <Compile Include="CalculateSpurs.vb" />
+    <Compile Include="ComplexNumFunctions.vb" />
+    <Compile Include="DesignFilter.vb" />
+    <Compile Include="FilterParameters.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TIPLLatinumForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TIPLLatinumForm.Designer.vb">
+      <DependentUpon>TIPLLatinumForm.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTICSProImport.Designer.vb">
+      <DependentUpon>FormTICSProImport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormTICSProImport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GeneralFunctions.vb" />
+    <Compile Include="UtilityFunctions.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="PhaseNoise.vb" />
+    <Compile Include="Settings.vb" />
+    <Compile Include="SplashScreen.Designer.vb">
+      <DependentUpon>SplashScreen.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SplashScreen.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AboutBox1.resx">
+      <DependentUpon>AboutBox1.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <!--<EmbeddedResource Include="Form1.en.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource><SubType>Designer</SubType>-->
+    <EmbeddedResource Include="TIPLLatinumForm.resx">
+      <DependentUpon>TIPLLatinumForm.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTICSProImport.resx">
+      <DependentUpon>FormTICSProImport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>PublicVbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashScreen.resx">
+      <DependentUpon>SplashScreen.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveA1stOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveA2ndOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveA3rdOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveA4thOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveB1stOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveB2ndOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveB3rdOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveB4thOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveC1stOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveC2ndOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveC3rdOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\ActiveC4thOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\BrickInfiniteZero.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\Passive1stOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\PAssive2ndOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\Passive3rdOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\Passive4thOrder.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Pictures\PLL Block.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="PLLatinum Sim.licenseheader" />
+    <None Include="Resources\PassiveThirdOrder.png" />
+    <None Include="Resources\PassiveSecondOrder.png" />
+    <None Include="Resources\PassiveFourthOrder.png" />
+    <None Include="Resources\Ideal_ZeroHzBW.PNG" />
+    <None Include="Resources\Ideal_NonComponent.PNG" />
+    <None Include="Resources\Ideal_InfiniteBW.PNG" />
+    <None Include="Resources\Ideal_BrickWall.png" />
+    <None Include="Resources\TexasInstrumentsHorizontal.png" />
+    <None Include="Resources\TI_platform_bar_red.png" />
+    <None Include="My Project\Pictures\BrickInfiniteZero1.PNG" />
+    <None Include="My Project\Pictures\BrickInfiniteZero11.PNG" />
+    <None Include="My Project\Pictures\BrickInfiniteZero12.PNG" />
+    <None Include="My Project\Pictures\IdealNonComponent.PNG" />
+    <None Include="My Project\Pictures\Drawing1.png" />
+    <None Include="My Project\Pictures\BrickInfiniteZero13.PNG" />
+    <None Include="Resources\ActiveAFourthOrder.png" />
+    <None Include="Resources\ActiveASecondOrder.png" />
+    <None Include="Resources\ActiveAThirdOrder.png" />
+    <None Include="Resources\ActiveBFourthOrder.png" />
+    <None Include="Resources\ActiveBSecondOrder.png" />
+    <None Include="Resources\ActiveBThirdOrder.png" />
+    <None Include="Resources\ActiveCFourthOrder.png" />
+    <None Include="Resources\ActiveCSecondOrder.png" />
+    <None Include="Resources\ActiveCThirdOrder.png" />
+    <None Include="Resources\Icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="PLLatinumSimDevices.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
