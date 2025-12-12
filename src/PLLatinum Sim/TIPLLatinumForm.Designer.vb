@@ -896,6 +896,7 @@ Partial Class TIPLLatinumForm
         Me.Label202 = New System.Windows.Forms.Label()
         Me.txtbox_SP_Xmax = New System.Windows.Forms.TextBox()
         Me.grpbox_SP_IntegratedSpurMetrics = New System.Windows.Forms.GroupBox()
+        Me.btn_SP_Help_IntegratedSpurMetrics = New System.Windows.Forms.Button()
         Me.Label43 = New System.Windows.Forms.Label()
         Me.txtbox_SP_SpurJitter = New System.Windows.Forms.TextBox()
         Me.Label44 = New System.Windows.Forms.Label()
@@ -7715,6 +7716,7 @@ Partial Class TIPLLatinumForm
         '
         'grpbox_SP_IntegratedSpurMetrics
         '
+        Me.grpbox_SP_IntegratedSpurMetrics.Controls.Add(Me.btn_SP_Help_IntegratedSpurMetrics)
         Me.grpbox_SP_IntegratedSpurMetrics.Controls.Add(Me.Label43)
         Me.grpbox_SP_IntegratedSpurMetrics.Controls.Add(Me.txtbox_SP_SpurJitter)
         Me.grpbox_SP_IntegratedSpurMetrics.Controls.Add(Me.Label44)
@@ -7726,6 +7728,12 @@ Partial Class TIPLLatinumForm
         resources.ApplyResources(Me.grpbox_SP_IntegratedSpurMetrics, "grpbox_SP_IntegratedSpurMetrics")
         Me.grpbox_SP_IntegratedSpurMetrics.Name = "grpbox_SP_IntegratedSpurMetrics"
         Me.grpbox_SP_IntegratedSpurMetrics.TabStop = False
+        '
+        'btn_SP_Help_IntegratedSpurMetrics
+        '
+        resources.ApplyResources(Me.btn_SP_Help_IntegratedSpurMetrics, "btn_SP_Help_IntegratedSpurMetrics")
+        Me.btn_SP_Help_IntegratedSpurMetrics.Name = "btn_SP_Help_IntegratedSpurMetrics"
+        Me.btn_SP_Help_IntegratedSpurMetrics.UseVisualStyleBackColor = True
         '
         'Label43
         '
@@ -13569,5 +13577,6 @@ Partial Class TIPLLatinumForm
     Friend WithEvents Label195 As System.Windows.Forms.Label
     Friend WithEvents txtbox_SD_DeviceType As System.Windows.Forms.TextBox
     Friend WithEvents cmb_SP_MASH_Sequence As System.Windows.Forms.ComboBox
+    Public WithEvents btn_SP_Help_IntegratedSpurMetrics As System.Windows.Forms.Button
 
 End Class

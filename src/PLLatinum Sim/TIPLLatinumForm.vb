@@ -21739,7 +21739,7 @@ Public Class TIPLLatinumForm
 
         Buffer = Buffer + "These are the mechanisms the phase detector spurs:" + vbCrLf + vbCrLf
 
-        Buffer = Buffer + "BasePulse" + vbCrLf
+        Buffer = Buffer + "BasePulse:" + vbCrLf
         Buffer = Buffer + "BasePulseSpur as defined for Fpd=1Hz, SpurGain=0 dB." + vbCrLf + vbCrLf
         Buffer = Buffer + "Leakage:" + vbCrLf
         Buffer = Buffer + "Leakage of the charge pump." + vbCrLf + vbCrLf
@@ -21748,6 +21748,23 @@ Public Class TIPLLatinumForm
 
         MsgBox(Buffer)
     End Sub
+
+
+    Private Sub btn_SP_Help_IntegratedSpurMetrics_Click(sender As Object, e As EventArgs) Handles btn_SP_Help_IntegratedSpurMetrics.Click
+        Dim Buffer As String
+        Buffer = ""
+
+
+        Buffer = Buffer + "Spur Power" + vbCrLf
+        Buffer = Buffer + "Calculated power from all the spurs.  Integration limits on phase noise tab apply" + vbCrLf + vbCrLf
+        Buffer = Buffer + "Spur Jitter:" + vbCrLf
+        Buffer = Buffer + "Jitter due to the spurs.  Integration limits on phase noise tab apply." + vbCrLf + vbCrLf
+        Buffer = Buffer + "Spur Area:" + vbCrLf
+        Buffer = Buffer + "Integrated area under the curve due to spurs.  Integration limits on phase noise tab apply." + vbCrLf + vbCrLf
+
+        MsgBox(Buffer)
+    End Sub
+
     Private Sub btn_SP_Help_IBSSpurMetrics_Click(sender As Object, e As EventArgs) Handles btn_SP_Help_IBSSpurMetrics.Click
         Dim Buffer As String
         Buffer = ""
@@ -23102,6 +23119,7 @@ Public Class TIPLLatinumForm
         If ltparameters.FastlockTimeOut > 0.000000000001 Then Call UpdateLockTimeTab(LockTimeSheet)
 
     End Sub
+
 
     Private Sub chkbox_SD_CascadeNoiseFromPreviousDevice_CheckedChanged(sender As Object, e As EventArgs) Handles chkbox_SD_CascadeNoiseFromPreviousDevice.CheckedChanged
         btn_SD_LoadDevice.BackColor = Color.Transparent
